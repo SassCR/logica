@@ -1,0 +1,28 @@
+Operações Lógicas
+
+Agora, as operações lógicas com binários são como "regras" que ajudam a comparar ou manipular esses números. As mais comuns são E (AND), OU (OR), NÃO (NOT), XOR (ou ou exclusivo), entre outras.
+
+A operação AND só dá 1 se os dois números forem 1. Caso contrário, ela dá 0.
+A	B	A AND B
+0	0	   0
+0	1	   0
+1	0	   0
+1	1	   1
+Então, "A AND B" é só 1 quando ambos forem 1.
+
+A operação OR dá 1 se qualquer um dos números for 1. Ela só dá 0 se os dois números forem 0.
+A	B	A OR B
+0	0	  0
+0	1	  1
+1	0	  1
+1	1     1
+Aqui, "A OR B" dá 1 se ao menos um for 1.
+
+O NOT é diferente. Ele inverte o valor. Se for 0, ele torna 1; se for 1, ele torna 0.
+Exemplo:
+A	NOT A
+0	    1
+1	    0
+
+a porta not inverte os valores ex: Se entrar 1 sai 0. Se entrar 0 sai 1.
+
